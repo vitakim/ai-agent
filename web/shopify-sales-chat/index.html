@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shopify Sales Chat</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Shopify Sales Agent</p>
+        <h1>Your sales copilot</h1>
+        <p class="lede">Ask for sales totals, compare time ranges, and inspect the agent trace behind each answer.</p>
+      </section>
+      <section class="workspace">
+        <section class="panel chat-panel">
+          <div id="messages" class="messages"></div>
+          <div class="quick-actions">
+            <button data-message="帮我查今天销售额">Today's sales</button>
+            <button data-message="对比昨天和今天">Yesterday vs today</button>
+            <button data-message="看一下最近7天销售表现">Last 7 days</button>
+            <button data-message="把刚才的销售摘要发到飞书">Send to Feishu</button>
+          </div>
+          <form id="chat-form" class="composer">
+            <textarea id="message-input" placeholder="Example: 帮我查今天销售额，或者对比昨天和今天的表现"></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </section>
+
+        <aside class="panel trace-panel">
+          <div class="trace-head">
+            <div>
+              <p class="trace-kicker">Agent Debug</p>
+              <h2>Execution Trace</h2>
+            </div>
+            <span id="trace-route" class="trace-route">Idle</span>
+          </div>
+          <div id="trace-empty" class="trace-empty">
+            Send a message to inspect how the agent routes, chooses tools, and forms the final answer.
+          </div>
+          <div id="trace-steps" class="trace-steps" hidden></div>
+        </aside>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

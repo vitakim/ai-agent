@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "shopify-sales": {
+      "command": "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\python3.12.exe",
+      "args": [
+        "./plugins/shopify-sales-agent/servers/shopify_sales_mcp.py"
+      ],
+      "env": {
+        "SHOPIFY_SHOP_DOMAIN": "${SHOPIFY_SHOP_DOMAIN}",
+        "SHOPIFY_ADMIN_ACCESS_TOKEN": "${SHOPIFY_ADMIN_ACCESS_TOKEN}",
+        "SHOPIFY_API_VERSION": "${SHOPIFY_API_VERSION}",
+        "DEFAULT_REPORT_TIMEZONE": "${DEFAULT_REPORT_TIMEZONE}",
+        "FEISHU_BOT_WEBHOOK": "${FEISHU_BOT_WEBHOOK}"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Gemini.env
+.env
+*.local
+*.log
+*.err
+
+# Google service account credentials
+funnyfuzzy-design-5c2e650db079.json
+*-service-account.json
+*credentials*.json
+
+# Python cache
+__pycache__/
+*.pyc

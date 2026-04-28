@@ -1,0 +1,42 @@
+{
+  "name": "shopify-sales-agent",
+  "version": "0.1.0",
+  "description": "A local agent for conversational Shopify sales queries and Feishu reporting.",
+  "author": {
+    "name": "[TODO: author name]",
+    "email": "[TODO: author email]",
+    "url": "[TODO: author URL]"
+  },
+  "homepage": "[TODO: documentation URL]",
+  "repository": "[TODO: repository URL]",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "sales",
+    "feishu",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Shopify Sales Agent",
+    "shortDescription": "Chat with your Shopify sales data.",
+    "longDescription": "A repo-local agent that can query Shopify sales in natural language, keep context across follow-up questions, and optionally send sales summaries to Feishu.",
+    "developerName": "[TODO: developer name]",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write",
+      "Data"
+    ],
+    "websiteURL": "[TODO: website URL]",
+    "privacyPolicyURL": "[TODO: privacy policy URL]",
+    "termsOfServiceURL": "[TODO: terms of service URL]",
+    "defaultPrompt": [
+      "帮我查询 Shopify 店铺今天的销售额。",
+      "对比昨天和今天的订单量与销售额。",
+      "把今天销售简报发到飞书。"
+    ],
+    "brandColor": "#16A34A"
+  }
+}
